@@ -1,0 +1,4 @@
+member_id,first_name,last_name,plan_code,effective_date
+M001,Jane,Smith,PLAN-A,2026-01-01
+M002,John,Doe,PLAN-B,2026-03-15
+M003,Alice,Johnson,PLAN-A,2026-06-01

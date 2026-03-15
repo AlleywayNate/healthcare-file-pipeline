@@ -1,0 +1,7 @@
+Validation Report for members_invalid.csv
+Processed at: 2026-03-15T01:43:44.774301
+----------------------------------------
+- Row 2: Missing or empty field 'last_name'
+- Row 3: Missing or empty field 'plan_code'
+- Row 3: Invalid date format '2026-13-45' (Expected YYYY-MM-DD)
+- Row 4: Missing or empty field 'member_id'
